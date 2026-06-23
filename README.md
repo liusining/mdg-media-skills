@@ -16,10 +16,10 @@
 
 近期分析报告：
 
+- [第 1069 期 · 监督政府（黄岩区人大投票否决政府项目）](btnews/1001_1100/btnews_1069.madugong-analysis.md)
 - [第 1068 期 · 散户炒美股 试验结束了](btnews/1001_1100/btnews_1068.madugong-analysis.md)
 - [第 1067 期 · 欧盟和中国，都要反"地方"保护主义](btnews/1001_1100/btnews_1067.madugong-analysis.md)
 - [第 1066 期 · 老佛爷退出北京 布尔乔亚故事过时了](btnews/1001_1100/btnews_1066.madugong-analysis.md)
-- [第 1065 期 · 网瘾学校在第三层 精神病院是第四层](btnews/1001_1100/btnews_1065.madugong-analysis.md)
 
 ## 安装 Skill
 
