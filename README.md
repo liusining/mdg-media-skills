@@ -17,9 +17,9 @@
 近期分析报告：
 
 - [第 1068 期 · 散户炒美股 试验结束了](btnews/1001_1100/btnews_1068.madugong-analysis.md)
+- [第 1067 期 · 欧盟和中国，都要反"地方"保护主义](btnews/1001_1100/btnews_1067.madugong-analysis.md)
 - [第 1066 期 · 老佛爷退出北京 布尔乔亚故事过时了](btnews/1001_1100/btnews_1066.madugong-analysis.md)
 - [第 1065 期 · 网瘾学校在第三层 精神病院是第四层](btnews/1001_1100/btnews_1065.madugong-analysis.md)
-- [第 1064 期 · 西北赛区西安赢 西部赛区成都赢](btnews/1001_1100/btnews_1064.madugong-analysis.md)
 
 ## 安装 Skill
 
