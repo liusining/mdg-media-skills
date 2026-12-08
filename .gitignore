@@ -25,3 +25,6 @@ __pycache__/
 *.pyc
 CLAUDE.md
 .playwright-mcp/
+
+# Private capture pipeline (scripts, state, logs)
+private/
